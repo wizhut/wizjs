@@ -39,7 +39,8 @@
     "url": "git+https://github.com/wizhut/wizjs.git"
   },
   "scripts": {
-    "test": "tap run"
+    "test": "tap run",
+    "bench": "node bench/run.js"
   },
   "version": "0.2.2"
 }

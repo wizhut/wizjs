@@ -30,7 +30,8 @@ structured like:
         functools: [functions],
         itertools: [functions],
         objects: [functions],
-        collections: [functions]
+        collections: [functions],
+        btree: [classes]
     },
     math: {
         numbers: [functions]
@@ -63,6 +64,7 @@ Both forms hand back the same objects, so they mix freely. Library internals
 * **itertools** ... [[docs](https://github.com/wizhut/wizjs/blob/main/docs/lang_itertools.md)]
 * **Objects** utility functions ... [[docs](https://github.com/wizhut/wizjs/blob/main/docs/lang_objects.md)]
 * **collections** (`Counter`, `DefaultDict`) ... [[docs](https://github.com/wizhut/wizjs/blob/main/docs/lang_collections.md)]
+* **B-trees** (`BBTreeMap`, an ordered map after bbtree's design, and the classic `BTreeMap`) ... [[docs](https://github.com/wizhut/wizjs/blob/main/docs/lang_btree.md)]
 * **Singleton** hack ... [[docs](https://github.com/wizhut/wizjs/blob/main/docs/lang_singleton.md)]
 
 ### Math
