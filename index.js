@@ -8,6 +8,7 @@ const flow = require('./src/lang/flow.js');
 const itertools = require('./src/lang/itertools.js');
 const objects = require('./src/lang/objects.js');
 const collections = require('./src/lang/collections.js');
+const strings = require('./src/lang/strings.js');
 const btree = require('./src/lang/btree.js');
 
 const { BadlyInitializedError } = require('./src/internal/exceptions.js');
@@ -26,6 +27,7 @@ module.exports = {
         itertools: itertools,
         objects: objects,
         collections: collections,
+        strings: strings,
         btree: btree
     },
     math: {

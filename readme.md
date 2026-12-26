@@ -42,6 +42,7 @@ load that area and the few it builds on, not the whole library.
 | `lang/itertools` | Python's itertools as 18 lazy generators: `count`, `cycle`, `chain`, `islice`, `groupby`, `product`, `pairwise`, `batched`, `zip_longest` and the rest, with `zip`, `range` and `enumerate`. `take` returns an array | [itertools](https://github.com/wizhut/wizjs/blob/main/docs/lang_itertools.md) |
 | `lang/functools` | `partial`, `reduce` and `cache` (also `memoize`), plus `compose` and `once` | [functools](https://github.com/wizhut/wizjs/blob/main/docs/lang_functools.md) |
 | `lang/collections` | `Counter` with `mostCommon`, and `DefaultDict` with a filling factory | [collections](https://github.com/wizhut/wizjs/blob/main/docs/lang_collections.md) |
+| `lang/strings` | `superstring`, a 2-approximate shortest common superstring | [strings](https://github.com/wizhut/wizjs/blob/main/docs/lang_strings.md) |
 | `lang/btree` | `BBTreeMap`, a fast ordered map for string or number keys, and `BTreeMap`, the classic B+-tree with an optional comparator | [btree](https://github.com/wizhut/wizjs/blob/main/docs/lang_btree.md) |
 | `lang/arrays` | `chunk`, `unique`, `flatten`, `compact`, and `accumulate` with named operators | [arrays](https://github.com/wizhut/wizjs/blob/main/docs/lang_arrays.md) |
 | `lang/checks` | `isNil`, `isEmpty`, `isString`, `isObject`, `isInteger` and friends, stricter than lodash's | [checks](https://github.com/wizhut/wizjs/blob/main/docs/lang_checks.md) |
