@@ -43,6 +43,7 @@ load that area and the few it builds on, not the whole library.
 | `lang/functools` | `partial`, `reduce` and `cache` (also `memoize`), plus `compose` and `once` | [functools](https://github.com/wizhut/wizjs/blob/main/docs/lang_functools.md) |
 | `lang/collections` | `Counter` with `mostCommon`, and `DefaultDict` with a filling factory | [collections](https://github.com/wizhut/wizjs/blob/main/docs/lang_collections.md) |
 | `lang/strings` | `superstring`, a 2-approximate shortest common superstring | [strings](https://github.com/wizhut/wizjs/blob/main/docs/lang_strings.md) |
+| `lang/sorting` | 38 sorting algorithms behind one contract, from `mergeSort`, `timSort` and `introSort` to `radixSort`, sorting networks and `bogoSort`, each returning a new array | [sorting](https://github.com/wizhut/wizjs/blob/main/docs/lang_sorting.md) |
 | `lang/btree` | `BBTreeMap`, a fast ordered map for string or number keys, and `BTreeMap`, the classic B+-tree with an optional comparator | [btree](https://github.com/wizhut/wizjs/blob/main/docs/lang_btree.md) |
 | `lang/arrays` | `chunk`, `unique`, `flatten`, `compact`, and `accumulate` with named operators | [arrays](https://github.com/wizhut/wizjs/blob/main/docs/lang_arrays.md) |
 | `lang/checks` | `isNil`, `isEmpty`, `isString`, `isObject`, `isInteger` and friends, stricter than lodash's | [checks](https://github.com/wizhut/wizjs/blob/main/docs/lang_checks.md) |
